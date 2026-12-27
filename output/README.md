@@ -11,3 +11,5 @@
 2. [Experiment 02: File CRUD Operations Using the Node.js fs Module](./Experiment-02-File-Handling/)
 
 3. [Experiment 03: Creating a Basic HTTP Server Using Node.js](./Experiment-03-HTTP-Server/)
+
+4. [Experiment 04: Building a Basic GraphQL API](./Experiment-04-GraphQL-API/)
